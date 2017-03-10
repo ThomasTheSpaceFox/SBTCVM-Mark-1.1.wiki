@@ -1,2 +1,14 @@
-Welcome to the SBTCVM-Mark-1.1 wiki!      
-![SBTCVM logo](https://github.com/ThomasTheSpaceFox/SBTCVM-Mark-1.1/blob/master/GFX/GFXLOGO.png?raw=true)
+![SBTCVM logo](https://github.com/ThomasTheSpaceFox/SBTCVM-Mark-1.1/blob/master/GFX/GFXLOGO.png?raw=true)        
+### Simple Balanced Ternary Computer Virtual Machine        
+
+SBTCVM Mark 1.1 is a Balanced Ternary Virtual Machine. Its primary goals include:    
+* Increase understanding and awareness of balanced ternary mathematics and logic.
+* provide Examples for both other Balanced Ternary VM projects, and real attempts at hardware. with the hardware side of things being more logical examples such as balanced ternary color handling and text encoding.
+* Be useful as a tool to study Balanced Ternary computation and Mathematics.
+      
+      
+For more Information:      
+* [[ The FAQ |FAQ]]      
+* The DOCS directory in the repository      
+* [Wikipedia: Balanced Ternary](https://en.wikipedia.org/wiki/Balanced_ternary)
+* [Wikipedia: Ternary Computer](https://en.wikipedia.org/wiki/Ternary_computer)
